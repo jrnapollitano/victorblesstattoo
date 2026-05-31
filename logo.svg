@@ -1,0 +1,201 @@
+<svg viewBox="0 0 640 560" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <defs>
+    <radialGradient id="roseG" cx="50%" cy="38%" r="68%">
+      <stop offset="0%" stop-color="#F05A4F"/>
+      <stop offset="45%" stop-color="#D5302B"/>
+      <stop offset="100%" stop-color="#8E1212"/>
+    </radialGradient>
+    <linearGradient id="goldG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F0DCA0"/>
+      <stop offset="42%" stop-color="#CBA45C"/>
+      <stop offset="100%" stop-color="#8A6518"/>
+    </linearGradient>
+    <linearGradient id="ribbonG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F4E3AE"/>
+      <stop offset="50%" stop-color="#D2AC62"/>
+      <stop offset="100%" stop-color="#9B7628"/>
+    </linearGradient>
+    <linearGradient id="ribbonFold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#B98F3E"/>
+      <stop offset="100%" stop-color="#6E4F12"/>
+    </linearGradient>
+    <linearGradient id="leafG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3A8C3E"/>
+      <stop offset="100%" stop-color="#114A18"/>
+    </linearGradient>
+    <linearGradient id="leafG2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2C7531"/>
+      <stop offset="100%" stop-color="#0C3A12"/>
+    </linearGradient>
+    <path id="artistArc" d="M150 470 A 185 150 0 0 0 490 470"/>
+  </defs>
+
+  <!-- ══════════ ROPE ARCH BORDER ══════════ -->
+  <g>
+    <!-- rope body -->
+    <path d="M118 392 A 215 200 0 0 1 522 392"
+          stroke="url(#goldG)" stroke-width="15" fill="none" stroke-linecap="round"/>
+    <!-- rope twist highlights -->
+    <path d="M118 392 A 215 200 0 0 1 522 392"
+          stroke="#7A5A18" stroke-width="15" fill="none" stroke-linecap="round"
+          stroke-dasharray="3 15" opacity="0.55"/>
+    <path d="M118 392 A 215 200 0 0 1 522 392"
+          stroke="#FBEFC4" stroke-width="3" fill="none" stroke-linecap="round"
+          stroke-dasharray="9 9" opacity="0.5"/>
+    <!-- inner thin guide -->
+    <path d="M132 396 A 200 186 0 0 1 508 396"
+          stroke="#1c150a" stroke-width="2" fill="none" opacity="0.45"/>
+  </g>
+
+  <!-- diamond accents -->
+  <g fill="url(#goldG)" stroke="#1c150a" stroke-width="1.6">
+    <path d="M320 40 l13 13 -13 13 -13 -13Z"/>
+    <path d="M120 392 l11 11 -11 11 -11 -11Z"/>
+    <path d="M520 392 l11 11 -11 11 -11 -11Z"/>
+  </g>
+
+  <!-- ══════════ EST. 2010 TOP BANNER ══════════ -->
+  <g>
+    <path d="M210 104 q110 -30 220 0 l-11 30 q-99 -25 -198 0Z"
+          fill="url(#ribbonG)" stroke="#6E4F12" stroke-width="2.2"/>
+    <path d="M210 104 l-16 9 18 26 11 -5Z" fill="url(#ribbonFold)" stroke="#6E4F12" stroke-width="1.8"/>
+    <path d="M430 104 l16 9 -18 26 -11 -5Z" fill="url(#ribbonFold)" stroke="#6E4F12" stroke-width="1.8"/>
+    <text x="320" y="128" text-anchor="middle" font-family="Georgia,serif"
+          font-size="22" letter-spacing="6" fill="#1c150a" font-weight="bold">EST. 2010</text>
+  </g>
+
+  <!-- stars + dots around arch -->
+  <g fill="url(#goldG)">
+    <path d="M170 168 l3.5 8 8.5 1 -6 6 1.5 8.5 -7.5 -4 -7.5 4 1.5 -8.5 -6 -6 8.5 -1Z"/>
+    <path d="M470 168 l3.5 8 8.5 1 -6 6 1.5 8.5 -7.5 -4 -7.5 4 1.5 -8.5 -6 -6 8.5 -1Z"/>
+    <path d="M140 240 l3 7 7 .8 -5 5 1 7 -6 -3.3 -6 3.3 1 -7 -5 -5 7 -.8Z"/>
+    <path d="M500 240 l3 7 7 .8 -5 5 1 7 -6 -3.3 -6 3.3 1 -7 -5 -5 7 -.8Z"/>
+  </g>
+  <g fill="#CBA45C">
+    <circle cx="198" cy="138" r="3.4"/><circle cx="442" cy="138" r="3.4"/>
+    <circle cx="150" cy="198" r="3"/><circle cx="490" cy="198" r="3"/>
+    <circle cx="132" cy="290" r="3"/><circle cx="508" cy="290" r="3"/>
+    <circle cx="140" cy="340" r="2.6"/><circle cx="500" cy="340" r="2.6"/>
+  </g>
+
+  <!-- ══════════ LEAVES ══════════ -->
+  <g stroke="#0c3a12" stroke-width="1.8" stroke-linejoin="round">
+    <!-- upper leaves -->
+    <path d="M320 168 C262 162 222 188 208 224 C256 220 296 202 320 182Z" fill="url(#leafG)"/>
+    <path d="M320 168 C378 162 418 188 432 224 C384 220 344 202 320 182Z" fill="url(#leafG)"/>
+    <!-- side leaves -->
+    <path d="M214 244 C246 240 282 256 296 280 C262 282 230 272 210 258Z" fill="url(#leafG2)"/>
+    <path d="M426 244 C394 240 358 256 344 280 C378 282 410 272 430 258Z" fill="url(#leafG2)"/>
+    <!-- small inner leaves -->
+    <path d="M258 182 C242 198 234 222 240 244 C258 230 270 210 272 190Z" fill="url(#leafG2)"/>
+    <path d="M382 182 C398 198 406 222 400 244 C382 230 370 210 368 190Z" fill="url(#leafG2)"/>
+  </g>
+  <g stroke="#114A18" stroke-width="1.2" opacity="0.55" stroke-linecap="round">
+    <path d="M208 224 L300 178"/><path d="M432 224 L340 178"/>
+    <path d="M210 258 L286 238"/><path d="M430 258 L354 238"/>
+  </g>
+
+  <!-- ══════════ TRADITIONAL ROSE ══════════ -->
+  <g stroke="#560A0A" stroke-width="3" stroke-linejoin="round">
+    <!-- outer petal ring -->
+    <path d="M320 150
+             C372 158 408 192 405 238
+             C402 286 366 314 320 314
+             C274 314 238 286 235 238
+             C232 192 268 158 320 150Z" fill="url(#roseG)"/>
+    <!-- outer petal scallops -->
+    <path d="M235 238 C236 214 248 196 268 188" fill="none"/>
+    <path d="M405 238 C404 214 392 196 372 188" fill="none"/>
+    <path d="M250 286 C268 304 292 312 320 311" fill="none"/>
+    <path d="M390 286 C372 304 348 312 320 311" fill="none"/>
+    <!-- middle petals -->
+    <path d="M320 178
+             C358 184 380 210 377 240
+             C374 274 350 290 320 290
+             C290 290 266 274 263 240
+             C260 210 282 184 320 178Z" fill="#BE1A1A"/>
+    <!-- left/right fold petals -->
+    <path d="M276 222 C284 200 304 188 322 192 C310 206 296 218 286 236Z" fill="#F05A4F" opacity="0.92"/>
+    <path d="M364 222 C356 200 336 188 318 192 C330 206 344 218 354 236Z" fill="#9E1414" opacity="0.92"/>
+    <!-- spiral center -->
+    <path d="M320 206
+             C344 209 355 227 348 247
+             C341 267 320 273 305 264
+             C289 254 292 230 308 222
+             C320 216 332 223 332 234
+             C332 243 324 249 317 246" fill="#D5302B"/>
+    <path d="M320 206
+             C344 209 355 227 348 247
+             C341 267 320 273 305 264
+             C289 254 292 230 308 222
+             C320 216 332 223 332 234
+             C332 243 324 249 317 246" fill="none" stroke="#560A0A" stroke-width="2.4"/>
+    <!-- lower petals -->
+    <path d="M263 264 C274 290 296 304 320 302 C302 288 288 276 277 256Z" fill="#8E1212"/>
+    <path d="M377 264 C366 290 344 304 320 302 C338 288 352 276 363 256Z" fill="#8E1212"/>
+    <!-- highlights -->
+    <path d="M300 200 C292 210 288 222 290 234" fill="none" stroke="#F4897F" stroke-width="2" opacity="0.7"/>
+  </g>
+
+  <!-- ══════════ MAIN BANNER (Victor Bless) ══════════ -->
+  <g>
+    <!-- left scroll end -->
+    <path d="M126 332 C96 330 78 350 72 374 C70 392 80 408 98 410
+             C86 398 88 372 110 366 C120 363 128 350 126 332Z"
+          fill="url(#ribbonFold)" stroke="#6E4F12" stroke-width="2.2"/>
+    <path d="M98 410 C112 410 122 398 122 382" fill="none" stroke="#5a3f0e" stroke-width="2"/>
+    <!-- right scroll end -->
+    <path d="M514 332 C544 330 562 350 568 374 C570 392 560 408 542 410
+             C554 398 552 372 530 366 C520 363 512 350 514 332Z"
+          fill="url(#ribbonFold)" stroke="#6E4F12" stroke-width="2.2"/>
+    <path d="M542 410 C528 410 518 398 518 382" fill="none" stroke="#5a3f0e" stroke-width="2"/>
+
+    <!-- main ribbon body -->
+    <path d="M126 330
+             C220 308 420 308 514 330
+             C508 352 510 380 520 398
+             C420 420 220 420 120 398
+             C130 380 132 352 126 330Z"
+          fill="url(#ribbonG)" stroke="#6E4F12" stroke-width="2.6"/>
+    <!-- top & bottom shading lines -->
+    <path d="M132 340 C222 320 418 320 508 340" stroke="#F4E3AE" stroke-width="2.2" opacity="0.65" fill="none"/>
+    <path d="M124 392 C220 412 420 412 516 392" stroke="#7A5A18" stroke-width="2.4" opacity="0.5" fill="none"/>
+
+    <!-- VICTOR BLESS -->
+    <text x="320" y="384" text-anchor="middle"
+          font-family="Georgia,'Palatino Linotype','Times New Roman',serif"
+          font-size="56" fill="#1c150a" font-weight="bold" font-style="italic"
+          letter-spacing="0.5">Victor Bless</text>
+  </g>
+
+  <!-- filigree flourish under banner -->
+  <g stroke="url(#goldG)" stroke-width="2.4" fill="none" stroke-linecap="round">
+    <path d="M278 432 C292 422 300 432 308 426 C314 421 318 428 320 432"/>
+    <path d="M362 432 C348 422 340 432 332 426 C326 421 322 428 320 432"/>
+    <circle cx="320" cy="434" r="2.6" fill="url(#goldG)" stroke="none"/>
+  </g>
+
+  <!-- ══════════ TATTOO ARTIST (curved) ══════════ -->
+  <text font-family="Georgia,serif" font-size="22" letter-spacing="7"
+        fill="url(#goldG)" font-weight="bold">
+    <textPath href="#artistArc" startOffset="50%" text-anchor="middle">TATTOO ARTIST</textPath>
+  </text>
+
+  <!-- ══════════ SWALLOWS ══════════ -->
+  <g transform="translate(196,452) scale(0.95)">
+    <path d="M0 16 C13 2 32 -1 50 8 C36 13 23 17 12 19 C25 21 38 25 50 32 C30 41 9 36 0 16Z"
+          fill="#D5302B" stroke="#560A0A" stroke-width="1.8"/>
+    <path d="M50 8 C63 1 76 6 70 19 C76 32 63 37 50 32 C57 25 57 14 50 8Z"
+          fill="#2C7531" stroke="#0c3a12" stroke-width="1.8"/>
+    <path d="M12 19 C8 26 4 30 -2 32" stroke="#560A0A" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <circle cx="7" cy="13" r="2.2" fill="#1c150a"/>
+  </g>
+  <g transform="translate(444,452) scale(-0.95,0.95)">
+    <path d="M0 16 C13 2 32 -1 50 8 C36 13 23 17 12 19 C25 21 38 25 50 32 C30 41 9 36 0 16Z"
+          fill="#D5302B" stroke="#560A0A" stroke-width="1.8"/>
+    <path d="M50 8 C63 1 76 6 70 19 C76 32 63 37 50 32 C57 25 57 14 50 8Z"
+          fill="#2C7531" stroke="#0c3a12" stroke-width="1.8"/>
+    <path d="M12 19 C8 26 4 30 -2 32" stroke="#560A0A" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <circle cx="7" cy="13" r="2.2" fill="#1c150a"/>
+  </g>
+</svg>

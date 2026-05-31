@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;900&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet"/>
+<style>
+  :root{
+    --red:#D32F2F; --green:#1B5E20; --gold:#C5A059; --charcoal:#212121;
+    --black:#000; --dark2:#0d0d0d; --parch:#F5F0E8; --muted:#9e8d6a; --text:#e8dfc8;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body{font-family:'Lato',sans-serif;color:var(--text);background:var(--black);line-height:1.6;font-weight:300}
+  h1,h2,h3,h4{font-family:'Cinzel',serif;font-weight:600;line-height:1.15;color:var(--parch)}
+  em{font-family:'Playfair Display',serif;font-style:italic;color:var(--gold)}
+
+  /* page system */
+  .page{position:relative;padding:60px 64px;min-height:1122px;background:var(--black);page-break-after:always;overflow:hidden}
+  .page:last-child{page-break-after:auto}
+  .label{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--red);font-weight:700;margin-bottom:10px}
+  .title{font-size:40px;margin-bottom:6px}
+  .subtitle{font-family:'Playfair Display',serif;font-style:italic;color:var(--gold);font-size:20px;margin-bottom:36px}
+  .divider{height:1px;background:linear-gradient(to right,var(--gold),transparent);margin:18px 0 34px;border:0}
+  .foot{position:absolute;bottom:30px;left:64px;right:64px;display:flex;justify-content:space-between;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);border-top:1px solid rgba(197,160,89,.18);padding-top:12px}
+  p.lead{color:var(--muted);font-size:14px;max-width:620px;margin-bottom:18px}
+
+  /* COVER */
+  .cover{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;
+    background:radial-gradient(ellipse at center,#161616 0%,#000 70%)}
+  .cover img{width:360px;filter:drop-shadow(0 8px 40px rgba(0,0,0,.8));margin-bottom:30px}
+  .cover h1{font-size:54px;letter-spacing:.04em}
+  .cover .kicker{font-size:12px;letter-spacing:.5em;text-transform:uppercase;color:var(--gold);margin:14px 0 4px}
+  .cover .meta{font-size:12px;letter-spacing:.25em;text-transform:uppercase;color:var(--muted);margin-top:24px}
+  .cover .rule{width:120px;height:2px;background:var(--red);margin:26px auto}
+
+  /* WEBSITE SNAPSHOT */
+  .browser{border:1px solid rgba(197,160,89,.3);border-radius:8px;overflow:hidden;background:#0a0a0a}
+  .browser .bar{display:flex;align-items:center;gap:7px;padding:10px 14px;background:#141414;border-bottom:1px solid rgba(197,160,89,.15)}
+  .browser .bar span{width:11px;height:11px;border-radius:50%;display:block}
+  .browser .url{margin-left:14px;font-size:11px;color:var(--muted);font-family:'Lato',sans-serif;letter-spacing:.05em}
+  .browser img{width:100%;display:block}
+
+  /* LOGO VARIATIONS */
+  .logo-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:8px}
+  .logo-cell{border:1px solid rgba(197,160,89,.2);border-radius:8px;padding:30px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:230px}
+  .logo-cell img{max-width:74%;max-height:150px;object-fit:contain}
+  .logo-cell.on-dark{background:#000}
+  .logo-cell.on-charcoal{background:var(--charcoal)}
+  .logo-cell.on-light{background:var(--parch)}
+  .logo-cell.on-red{background:var(--red)}
+  .logo-cell .cap{margin-top:16px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+  .logo-cell.on-light .cap{color:#6b5d3f}
+
+  /* CLEARSPACE / MISUSE */
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  .card{border:1px solid rgba(197,160,89,.2);border-radius:8px;padding:22px;background:var(--dark2)}
+  .card h4{font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:12px;color:var(--gold)}
+  .dont li{color:#e0a3a3} .do li{color:#a9c7ab}
+  .card ul{list-style:none;font-size:12.5px}
+  .card li{padding:6px 0 6px 22px;position:relative}
+  .card li::before{position:absolute;left:0;top:5px;font-size:12px}
+  .do li::before{content:'✓';color:#4caf50}
+  .dont li::before{content:'✕';color:var(--red)}
+
+  /* PALETTE */
+  .swatches{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:6px}
+  .swatch{border:1px solid rgba(197,160,89,.18);border-radius:8px;overflow:hidden}
+  .swatch .chip{height:120px}
+  .swatch .info{padding:12px 12px 16px;background:var(--dark2)}
+  .swatch .nm{font-family:'Cinzel',serif;font-size:12px;color:var(--parch);margin-bottom:4px}
+  .swatch .hex{font-size:11px;color:var(--gold);letter-spacing:.08em}
+  .swatch .rgb{font-size:9.5px;color:var(--muted);letter-spacing:.04em;margin-top:2px}
+  .pal-note{margin-top:26px;font-size:12.5px;color:var(--muted)}
+
+  /* TYPOGRAPHY */
+  .type-row{border:1px solid rgba(197,160,89,.18);border-radius:8px;padding:24px 26px;margin-bottom:18px;background:var(--dark2)}
+  .type-row .tag{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--red);margin-bottom:6px;font-weight:700}
+  .type-row .meta{font-size:11px;color:var(--muted);letter-spacing:.06em;margin-top:8px}
+  .sample-cinzel{font-family:'Cinzel',serif;font-weight:900;font-size:34px;color:var(--parch);letter-spacing:.03em}
+  .sample-play{font-family:'Playfair Display',serif;font-style:italic;font-size:30px;color:var(--gold)}
+  .sample-lato{font-family:'Lato',sans-serif;font-size:16px;color:var(--text);font-weight:300}
+  .glyphs{font-family:'Cinzel',serif;color:var(--muted);font-size:15px;letter-spacing:.12em;margin-top:10px}
+
+  .app-note{display:flex;gap:14px;align-items:flex-start;margin-top:14px}
+  .app-note .b{color:var(--gold);font-family:'Cinzel',serif}
+</style>
+</head>
+<body>
+
+<!-- ░░ COVER ░░ -->
+<section class="page cover">
+  <img src="logo.png" alt="Victor Bless"/>
+  <div class="kicker">Tattoo Artist · Dublin, Ireland</div>
+  <h1>Brand Guidelines</h1>
+  <div class="rule"></div>
+  <p class="subtitle">Tradition &amp; Art Since 2010</p>
+  <div class="meta">Visual Identity System · Version 1.0 · 2026</div>
+</section>
+
+<!-- ░░ WEBSITE SNAPSHOT ░░ -->
+<section class="page">
+  <div class="label">Digital Presence</div>
+  <h2 class="title">Website <em>Overview</em></h2>
+  <hr class="divider"/>
+  <p class="lead">The full Victor Bless website — a dark, cinematic single-page experience built around the logo, real tattoo photography, parallax storytelling and an integrated booking flow.</p>
+  <div class="browser">
+    <div class="bar">
+      <span style="background:#ff5f56"></span><span style="background:#ffbd2e"></span><span style="background:#27c93f"></span>
+      <span class="url">victorbless.ie</span>
+    </div>
+    <img src="site-fullpage.png" alt="Full website screenshot"/>
+  </div>
+  <div class="foot"><span>Victor Bless · Brand Guidelines</span><span>Website Overview</span></div>
+</section>
+
+<!-- ░░ LOGO VARIATIONS ░░ -->
+<section class="page">
+  <div class="label">The Mark</div>
+  <h2 class="title">Logo <em>Variations</em></h2>
+  <hr class="divider"/>
+  <p class="lead">The primary mark is a traditional-style emblem: a red rose framed by a rope crest, gold banner, swallows and the "Est. 2010" ribbon. Use the full-colour version whenever possible. Monochrome variants exist for single-colour and low-contrast contexts.</p>
+  <div class="logo-grid">
+    <div class="logo-cell on-dark"><img src="logo.png"/><div class="cap">Primary · Full Colour (on Black)</div></div>
+    <div class="logo-cell on-light"><img src="logo.png"/><div class="cap">Primary · Full Colour (on Parchment)</div></div>
+    <div class="logo-cell on-dark"><img src="logo-gold.png"/><div class="cap">Gold Monochrome · Reverse</div></div>
+    <div class="logo-cell on-light"><img src="logo-black.png"/><div class="cap">Solid Black · One-Colour</div></div>
+    <div class="logo-cell on-charcoal"><img src="logo-white.png"/><div class="cap">Solid White · Reverse</div></div>
+    <div class="logo-cell on-red"><img src="logo-white.png"/><div class="cap">White on Scarlet · Accent</div></div>
+  </div>
+  <div class="foot"><span>Victor Bless · Brand Guidelines</span><span>Logo Variations</span></div>
+</section>
+
+<!-- ░░ CLEAR SPACE & MISUSE ░░ -->
+<section class="page">
+  <div class="label">Protecting the Mark</div>
+  <h2 class="title">Usage &amp; <em>Clear Space</em></h2>
+  <hr class="divider"/>
+  <p class="lead">Always preserve clear space around the logo equal to the height of the "Est. 2010" ribbon. Never crowd, distort or recolour the mark outside the approved palette.</p>
+  <div class="two">
+    <div class="card do">
+      <h4>Do</h4>
+      <ul>
+        <li>Keep generous clear space on all sides</li>
+        <li>Use full colour on dark backgrounds first</li>
+        <li>Use the white/gold mono on busy photography</li>
+        <li>Scale proportionally — never below 32px tall on screen</li>
+        <li>Place on solid black, charcoal or parchment</li>
+      </ul>
+    </div>
+    <div class="card dont">
+      <h4>Don't</h4>
+      <ul>
+        <li>Stretch, squash or rotate the emblem</li>
+        <li>Recolour the rose or banner arbitrarily</li>
+        <li>Add drop shadows, outlines or glows</li>
+        <li>Place on low-contrast or clashing colours</li>
+        <li>Rebuild or rearrange the lock-up elements</li>
+      </ul>
+    </div>
+  </div>
+  <div class="app-note"><span class="b">Minimum size:</span><span style="color:var(--muted);font-size:12.5px">Digital 32px height · Print 18mm height. Below this, use the rose icon only.</span></div>
+  <div class="foot"><span>Victor Bless · Brand Guidelines</span><span>Usage &amp; Clear Space</span></div>
+</section>
+
+<!-- ░░ COLOUR PALETTE ░░ -->
+<section class="page">
+  <div class="label">Colour</div>
+  <h2 class="title">The <em>Palette</em></h2>
+  <hr class="divider"/>
+  <p class="lead">A bold, classic tattoo palette. Deep scarlet and forest green carry the traditional rose; aged gold provides the crest and accents; pure black anchors the entire identity.</p>
+  <div class="swatches">
+    <div class="swatch"><div class="chip" style="background:#D32F2F"></div><div class="info"><div class="nm">Deep Scarlet</div><div class="hex">#D32F2F</div><div class="rgb">211 · 47 · 47</div></div></div>
+    <div class="swatch"><div class="chip" style="background:#1B5E20"></div><div class="info"><div class="nm">Forest Green</div><div class="hex">#1B5E20</div><div class="rgb">27 · 94 · 32</div></div></div>
+    <div class="swatch"><div class="chip" style="background:#C5A059"></div><div class="info"><div class="nm">Aged Gold</div><div class="hex">#C5A059</div><div class="rgb">197 · 160 · 89</div></div></div>
+    <div class="swatch"><div class="chip" style="background:#212121"></div><div class="info"><div class="nm">Charcoal</div><div class="hex">#212121</div><div class="rgb">33 · 33 · 33</div></div></div>
+    <div class="swatch"><div class="chip" style="background:#000000"></div><div class="info"><div class="nm">Pure Black</div><div class="hex">#000000</div><div class="rgb">0 · 0 · 0</div></div></div>
+  </div>
+  <p class="pal-note"><strong style="color:var(--parch)">Backgrounds</strong> are pure black (#000) with charcoal (#212121) panels. <strong style="color:var(--parch)">Text</strong> uses warm parchment (#F5F0E8 / #e8dfc8); <strong style="color:var(--parch)">accents &amp; rules</strong> use aged gold. Scarlet is reserved for primary actions (buttons, links) and key highlights — use sparingly for maximum impact.</p>
+  <div class="foot"><span>Victor Bless · Brand Guidelines</span><span>Colour Palette</span></div>
+</section>
+
+<!-- ░░ TYPOGRAPHY ░░ -->
+<section class="page">
+  <div class="label">Type</div>
+  <h2 class="title"><em>Typography</em></h2>
+  <hr class="divider"/>
+  <p class="lead">Three typefaces define the voice: an engraved display serif for headlines, an elegant italic for accents, and a clean humanist sans for body and interface text.</p>
+
+  <div class="type-row">
+    <div class="tag">Primary Display · Headlines</div>
+    <div class="sample-cinzel">VICTOR BLESS</div>
+    <div class="glyphs">A B C D E F G · a b c d e f g · 1 2 3 4 5 0</div>
+    <div class="meta">Cinzel — Weights 400 / 600 / 900 · uppercase, wide tracking</div>
+  </div>
+
+  <div class="type-row">
+    <div class="tag">Secondary Display · Accents &amp; Taglines</div>
+    <div class="sample-play">Tradition &amp; Art Since 2010</div>
+    <div class="meta">Playfair Display Italic — emphasis words, quotes, section accents</div>
+  </div>
+
+  <div class="type-row">
+    <div class="tag">Body &amp; Interface</div>
+    <div class="sample-lato">The quick brown fox jumps over the lazy dog. Clean, legible and modern — used for paragraphs, navigation, forms and all UI labels.</div>
+    <div class="meta">Lato — Weights 300 / 400 / 700 · body copy &amp; navigation</div>
+  </div>
+
+  <div class="foot"><span>Victor Bless · Brand Guidelines</span><span>Typography</span></div>
+</section>
+
+</body>
+</html>

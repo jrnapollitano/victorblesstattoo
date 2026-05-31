@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en-IE">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Victor Bless · Tattoo Artist · Dublin</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;900&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<!-- ═══  CURSOR  ═══ -->
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- ═══  PRELOADER  ═══ -->
+<div class="preloader" id="preloader">
+  <div class="preloader-inner">
+    <img src="logo.png" alt="Victor Bless" class="preloader-logo" />
+    <div class="preloader-bar"><div class="preloader-fill" id="preloaderFill"></div></div>
+  </div>
+</div>
+
+<!-- ═══  NAV  ═══ -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="#hero" class="nav-logo">
+      <img src="logo.png" alt="Victor Bless" class="logo-img" />
+    </a>
+    <ul class="nav-links">
+      <li><a href="#about">The Artist</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#styles">Styles</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#booking" class="btn-nav">Book Now</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mm-close" id="mmClose">✕</button>
+  <img src="logo.png" alt="Victor Bless" class="mm-logo" />
+  <a href="#about"   class="mm-link">The Artist</a>
+  <a href="#gallery" class="mm-link">Gallery</a>
+  <a href="#styles"  class="mm-link">Styles</a>
+  <a href="#process" class="mm-link">Process</a>
+  <a href="#booking" class="mm-link highlight">Book a Consultation</a>
+</div>
+<div class="mm-backdrop" id="mmBackdrop"></div>
+
+<!-- ═══════════════════════════════════════════════════════════
+     HERO  — parallax canvas + real bg
+     ═══════════════════════════════════════════════════════════ -->
+<section id="hero">
+  <div class="hero-bg" id="heroBg"
+    style="background-image:url('https://images.pexels.com/photos/2126124/pexels-photo-2126124.jpeg?auto=compress&cs=tinysrgb&w=1600')">
+  </div>
+  <div class="hero-overlay"></div>
+  <canvas id="heroCanvas"></canvas>
+
+  <div class="hero-content" id="heroContent">
+    <div class="hero-badge">Est. 2010 · Dublin, Ireland</div>
+
+    <!-- 3D LOGO STAGE -->
+    <div class="logo-stage" id="logoStage">
+      <div class="logo-3d" id="logo3d">
+        <span class="logo-glow-ring"></span>
+        <span class="logo-glow-ring ring2"></span>
+        <img src="logo.png" alt="Victor Bless Tattoo Artist" class="hero-logo-img logo-face" />
+        <img src="logo.png" alt="" class="hero-logo-img logo-reflection" aria-hidden="true" />
+      </div>
+    </div>
+
+    <p class="hero-tagline">Tradition & Art Since 2010</p>
+    <div class="hero-cta">
+      <a href="#booking" class="btn-primary">Book a Consultation</a>
+      <a href="#gallery" class="btn-secondary">View Gallery</a>
+    </div>
+  </div>
+
+  <div class="hero-scroll">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     ABOUT
+     ═══════════════════════════════════════════════════════════ -->
+<section id="about">
+  <div class="about-inner">
+    <div class="about-visual reveal-left">
+      <div class="about-img-frame">
+        <img
+          src="victor-bless.jpg"
+          onerror="this.onerror=null;this.src='https://images.pexels.com/photos/7203739/pexels-photo-7203739.jpeg?auto=compress&cs=tinysrgb&w=700&h=900&fit=crop'"
+          alt="Victor Bless — Tattoo Artist"
+          class="about-img"
+          loading="lazy"
+        />
+        <div class="about-img-badge">
+          <img src="logo.png" alt="Victor Bless" />
+        </div>
+        <div class="frame-corner fc-tl"></div>
+        <div class="frame-corner fc-tr"></div>
+        <div class="frame-corner fc-bl"></div>
+        <div class="frame-corner fc-br"></div>
+      </div>
+    </div>
+
+    <div class="about-text reveal-right">
+      <div class="section-label">About the Artist</div>
+      <h2 class="section-title">Meet<br/><em>Victor Bless</em></h2>
+      <div class="divider-rose">
+        <svg viewBox="0 0 220 24" xmlns="http://www.w3.org/2000/svg">
+          <line x1="0" y1="12" x2="88" y2="12" stroke="#C5A059" stroke-width="1"/>
+          <path d="M100 12 C104 5 116 5 120 12 C116 19 104 19 100 12Z" fill="#D32F2F"/>
+          <line x1="132" y1="12" x2="220" y2="12" stroke="#C5A059" stroke-width="1"/>
+        </svg>
+      </div>
+      <p class="about-p">Based in the heart of <strong>Dublin, Ireland</strong>, Victor Bless has spent over 14 years perfecting the craft of tattooing. Known for bold lines, rich colours, and a deep respect for the traditional American style, Victor's work tells stories that last a lifetime.</p>
+      <p class="about-p">Every piece is a unique collaboration — your vision, his expertise. From delicate fine-line work to full sleeves and cover-ups, no project is too ambitious. Victor brings the same dedication and passion to every client, whether it's your first tattoo or your twentieth.</p>
+      <div class="about-tags">
+        <span class="tag">Old School</span>
+        <span class="tag">Neo-Traditional</span>
+        <span class="tag">Blackwork</span>
+        <span class="tag">Fine Line</span>
+        <span class="tag">Cover-Up</span>
+        <span class="tag">Watercolour</span>
+      </div>
+      <a href="#booking" class="btn-primary">Book a Session</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     PARALLAX BAND 1
+     ═══════════════════════════════════════════════════════════ -->
+<div class="parallax-band" id="parallaxBand1"
+  data-bg="https://images.pexels.com/photos/4125582/pexels-photo-4125582.jpeg?auto=compress&cs=tinysrgb&w=1600">
+  <div class="parallax-overlay"></div>
+  <div class="parallax-content reveal">
+    <p class="parallax-quote">"Every tattoo is a story written in ink — permanent proof that something mattered."</p>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════
+     GALLERY
+     ═══════════════════════════════════════════════════════════ -->
+<section id="gallery">
+  <div class="section-header">
+    <div class="section-label">Portfolio</div>
+    <h2 class="section-title reveal">Gallery of<br/><em>Work</em></h2>
+    <div class="divider-rose reveal" style="justify-content:center;display:flex">
+      <svg viewBox="0 0 220 24" xmlns="http://www.w3.org/2000/svg">
+        <line x1="0" y1="12" x2="88" y2="12" stroke="#C5A059" stroke-width="1"/>
+        <path d="M100 12 C104 5 116 5 120 12 C116 19 104 19 100 12Z" fill="#D32F2F"/>
+        <line x1="132" y1="12" x2="220" y2="12" stroke="#C5A059" stroke-width="1"/>
+      </svg>
+    </div>
+  </div>
+
+  <div class="gallery-filter reveal">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="traditional">Traditional</button>
+    <button class="filter-btn" data-filter="neo">Neo-Traditional</button>
+    <button class="filter-btn" data-filter="blackwork">Blackwork</button>
+    <button class="filter-btn" data-filter="fineline">Fine Line</button>
+    <button class="filter-btn" data-filter="colour">Colour</button>
+  </div>
+
+  <div class="gallery-grid" id="galleryGrid"></div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lb-close" id="lbClose">✕</button>
+    <button class="lb-prev" id="lbPrev">&#8592;</button>
+    <button class="lb-next" id="lbNext">&#8594;</button>
+    <div class="lb-img-wrap">
+      <img id="lbImg" src="" alt="" />
+    </div>
+    <div class="lb-info">
+      <h3 id="lbTitle"></h3>
+      <p id="lbStyle"></p>
+    </div>
+  </div>
+  <div class="lb-overlay" id="lbOverlay"></div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     PARALLAX BAND 2
+     ═══════════════════════════════════════════════════════════ -->
+<div class="parallax-band" id="parallaxBand2"
+  data-bg="https://images.pexels.com/photos/5191123/pexels-photo-5191123.jpeg?auto=compress&cs=tinysrgb&w=1600">
+  <div class="parallax-overlay"></div>
+  <div class="parallax-content reveal">
+    <div class="section-label" style="color:#C5A059">Dublin's Premier Tattoo Studio</div>
+    <h2 style="font-family:'Cinzel',serif;font-size:clamp(2rem,5vw,3.5rem);color:#F5F0E8;margin-bottom:1.5rem;">Art That Speaks<br/><em style="font-family:'Playfair Display',serif;color:#C5A059">Without Words</em></h2>
+    <a href="#booking" class="btn-primary">Reserve Your Spot</a>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════
+     STYLES
+     ═══════════════════════════════════════════════════════════ -->
+<section id="styles">
+  <canvas id="stylesCanvas"></canvas>
+  <div class="section-header">
+    <div class="section-label">Specialities</div>
+    <h2 class="section-title reveal">Styles &<br/><em>Techniques</em></h2>
+  </div>
+
+  <div class="styles-grid">
+
+    <div class="style-card reveal" style="--delay:0s">
+      <div class="style-card-img">
+        <img src="https://images.pexels.com/photos/1461816/pexels-photo-1461816.jpeg?auto=compress&cs=tinysrgb&w=600&h=440&fit=crop" alt="Old school traditional tattoo" loading="lazy"/>
+        <div class="style-card-overlay"></div>
+      </div>
+      <div class="style-card-body">
+        <h3>Old School Traditional</h3>
+        <p>Bold outlines, primary colours, timeless iconography. The foundation of all tattooing — anchors, roses, swallows, and daggers done right.</p>
+        <div class="style-bar"><div class="style-fill" style="--w:95%"></div></div>
+        <span class="style-level">Master Level</span>
+      </div>
+    </div>
+
+    <div class="style-card reveal" style="--delay:0.1s">
+      <div class="style-card-img">
+        <img src="https://images.pexels.com/photos/7203739/pexels-photo-7203739.jpeg?auto=compress&cs=tinysrgb&w=600&h=440&fit=crop" alt="Neo-traditional tattoo" loading="lazy"/>
+        <div class="style-card-overlay"></div>
+      </div>
+      <div class="style-card-body">
+        <h3>Neo-Traditional</h3>
+        <p>Classic imagery reimagined with expanded colour palettes, intricate shading, and elaborate detail. Where tradition meets modern artistry.</p>
+        <div class="style-bar"><div class="style-fill" style="--w:90%"></div></div>
+        <span class="style-level">Expert Level</span>
+      </div>
+    </div>
+
+    <div class="style-card reveal" style="--delay:0.2s">
+      <div class="style-card-img">
+        <img src="https://images.pexels.com/photos/12038947/pexels-photo-12038947.jpeg?auto=compress&cs=tinysrgb&w=600&h=440&fit=crop" alt="Blackwork tattoo" loading="lazy"/>
+        <div class="style-card-overlay"></div>
+      </div>
+      <div class="style-card-body">
+        <h3>Blackwork</h3>
+        <p>Pure black ink, geometric patterns, and graphic impact. Striking designs that age beautifully and make a powerful statement.</p>
+        <div class="style-bar"><div class="style-fill" style="--w:88%"></div></div>
+        <span class="style-level">Expert Level</span>
+      </div>
+    </div>
+
+    <div class="style-card reveal" style="--delay:0.3s">
+      <div class="style-card-img">
+        <img src="https://images.pexels.com/photos/2181245/pexels-photo-2181245.jpeg?auto=compress&cs=tinysrgb&w=600&h=440&fit=crop" alt="Fine line tattoo" loading="lazy"/>
+        <div class="style-card-overlay"></div>
+      </div>
+      <div class="style-card-body">
+        <h3>Fine Line</h3>
+        <p>Delicate, precise, and breathtakingly detailed. Hairline strokes that create an almost photographic quality on the skin.</p>
+        <div class="style-bar"><div class="style-fill" style="--w:82%"></div></div>
+        <span class="style-level">Advanced Level</span>
+      </div>
+    </div>
+
+    <div class="style-card reveal" style="--delay:0.4s">
+      <div class="style-card-img">
+        <img src="https://images.pexels.com/photos/8184242/pexels-photo-8184242.jpeg?auto=compress&cs=tinysrgb&w=600&h=440&fit=crop" alt="Cover-up tattoo" loading="lazy"/>
+        <div class="style-card-overlay"></div>
+      </div>
+      <div class="style-card-body">
+        <h3>Cover-Up</h3>
+        <p>Transform regret into art. Victor specialises in creative solutions that turn old or faded tattoos into stunning new pieces.</p>
+        <div class="style-bar"><div class="style-fill" style="--w:92%"></div></div>
+        <span class="style-level">Specialist</span>
+      </div>
+    </div>
+
+    <div class="style-card reveal" style="--delay:0.5s">
+      <div class="style-card-img">
+        <img src="https://images.pexels.com/photos/2231633/pexels-photo-2231633.jpeg?auto=compress&cs=tinysrgb&w=600&h=440&fit=crop" alt="Colour tattoo" loading="lazy"/>
+        <div class="style-card-overlay"></div>
+      </div>
+      <div class="style-card-body">
+        <h3>Full Colour</h3>
+        <p>Vivid, saturated colour work that pops off the skin. From bright traditional palettes to watercolour-inspired splashes.</p>
+        <div class="style-bar"><div class="style-fill" style="--w:85%"></div></div>
+        <span class="style-level">Expert Level</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     PARALLAX BAND 3 — Studio interior
+     ═══════════════════════════════════════════════════════════ -->
+<div class="parallax-band" id="parallaxBand3"
+  data-bg="https://images.pexels.com/photos/7005723/pexels-photo-7005723.jpeg?auto=compress&cs=tinysrgb&w=1600">
+  <div class="parallax-overlay" style="background:rgba(13,10,4,0.75)"></div>
+  <div class="parallax-content reveal">
+    <div class="section-label" style="color:#D32F2F">The Studio</div>
+    <h2 style="font-family:'Cinzel',serif;font-size:clamp(1.8rem,4vw,3rem);color:#F5F0E8;margin-bottom:1rem;">A Space Built for Art</h2>
+    <p style="color:#9e8d6a;max-width:550px;margin:0 auto 2rem;font-size:1rem;">Our Dublin studio is a sanctuary for creativity — fully sterile, beautifully designed, and crafted to put you at ease from the moment you walk in.</p>
+    <div class="studio-pillars">
+      <div class="pillar"><span>✦</span><p>Hospital-Grade Sterilisation</p></div>
+      <div class="pillar"><span>✦</span><p>Premium Ink Brands</p></div>
+      <div class="pillar"><span>✦</span><p>Private Consultation Room</p></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════
+     PROCESS
+     ═══════════════════════════════════════════════════════════ -->
+<section id="process">
+  <div class="section-header">
+    <div class="section-label">How It Works</div>
+    <h2 class="section-title reveal">The Creative<br/><em>Process</em></h2>
+  </div>
+
+  <div class="process-steps">
+    <div class="process-step reveal" style="--delay:0s">
+      <div class="step-number">01</div>
+      <div class="step-icon-wrap">
+        <svg viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="28" cy="28" r="26" stroke="#C5A059" stroke-width="1.5"/>
+          <path d="M28 14 C34 20 37 26 34 33 C31 40 28 42 28 42 C28 42 25 40 22 33 C19 26 22 20 28 14Z" fill="none" stroke="#D32F2F" stroke-width="1.5"/>
+          <circle cx="28" cy="32" r="4" fill="#D32F2F" opacity="0.8"/>
+        </svg>
+      </div>
+      <h3>Free Consultation</h3>
+      <p>We start with a chat — in person or online. Tell us your idea, share references, and we'll discuss placement, size, and style.</p>
+    </div>
+
+    <div class="process-connector reveal" style="--delay:0.1s"></div>
+
+    <div class="process-step reveal" style="--delay:0.2s">
+      <div class="step-number">02</div>
+      <div class="step-icon-wrap">
+        <svg viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="28" cy="28" r="26" stroke="#C5A059" stroke-width="1.5"/>
+          <rect x="16" y="12" width="24" height="30" rx="3" stroke="#C5A059" stroke-width="1.3"/>
+          <line x1="21" y1="21" x2="35" y2="21" stroke="#C5A059" stroke-width="1"/>
+          <line x1="21" y1="27" x2="35" y2="27" stroke="#C5A059" stroke-width="1"/>
+          <line x1="21" y1="33" x2="28" y2="33" stroke="#C5A059" stroke-width="1"/>
+          <circle cx="37" cy="38" r="6" fill="#D32F2F"/>
+          <path d="M34 38 L36 40 L40 36" stroke="white" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <h3>Custom Design</h3>
+      <p>Victor creates a bespoke design built around your vision. We refine it together until it's exactly right before a single needle touches skin.</p>
+    </div>
+
+    <div class="process-connector reveal" style="--delay:0.3s"></div>
+
+    <div class="process-step reveal" style="--delay:0.4s">
+      <div class="step-number">03</div>
+      <div class="step-icon-wrap">
+        <svg viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="28" cy="28" r="26" stroke="#C5A059" stroke-width="1.5"/>
+          <path d="M38 16 L41 13 L45 17 L42 20" fill="none" stroke="#C5A059" stroke-width="1.5"/>
+          <path d="M38 16 L16 38 L13 41 L16 44 L19 41 L41 19Z" fill="none" stroke="#C5A059" stroke-width="1.5"/>
+          <path d="M13 41 L10 47 L16 45Z" fill="#D32F2F"/>
+        </svg>
+      </div>
+      <h3>Tattoo Session</h3>
+      <p>Executed with surgical precision in our fully sterile Dublin studio. We work at your pace — breaks whenever you need them.</p>
+    </div>
+
+    <div class="process-connector reveal" style="--delay:0.5s"></div>
+
+    <div class="process-step reveal" style="--delay:0.6s">
+      <div class="step-number">04</div>
+      <div class="step-icon-wrap">
+        <svg viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="28" cy="28" r="26" stroke="#C5A059" stroke-width="1.5"/>
+          <path d="M28 14 C36 14 42 20 42 28 C42 36 36 42 28 42 C20 42 14 36 14 28 C14 20 20 14 28 14Z" fill="none" stroke="#C5A059" stroke-width="1.3"/>
+          <path d="M21 28 L26 33 L35 22" stroke="#C5A059" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <path d="M28 8 L28 14 M28 42 L28 48 M8 28 L14 28 M42 28 L48 28" stroke="#D32F2F" stroke-width="1.5"/>
+        </svg>
+      </div>
+      <h3>Aftercare Support</h3>
+      <p>Full written aftercare instructions plus ongoing support. We're here if you have questions during healing — your piece is our reputation.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     TESTIMONIALS
+     ═══════════════════════════════════════════════════════════ -->
+<section id="testimonials">
+  <div class="section-header">
+    <div class="section-label">Client Stories</div>
+    <h2 class="section-title reveal">What Dublin<br/><em>is Saying</em></h2>
+  </div>
+
+  <div class="testimonial-viewport">
+    <div class="testimonial-track" id="testimonialTrack">
+
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"Got my sleeve done by Victor over three sessions — absolute legend. The lads in work can't stop asking about it. Best money I've ever spent, no doubt."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar" style="background:linear-gradient(135deg,#8B0000,#212121)">CM</div>
+          <div>
+            <strong>Ciarán Murphy</strong>
+            <span>Neo-Traditional · Full Sleeve · Dublin</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"I was dead nervous — first tattoo ever. Victor made me feel completely at ease. The result is class altogether. Already planning the next one!"</p>
+        <div class="testimonial-author">
+          <div class="author-avatar" style="background:linear-gradient(135deg,#4A0E8F,#1B5E20)">SO</div>
+          <div>
+            <strong>Siobhán O'Brien</strong>
+            <span>Fine Line · Wrist · First Tattoo</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"Brilliant cover-up job. Had a terrible old tattoo from years ago — Victor turned it into something I'm actually proud to show off. Couldn't be happier."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar" style="background:linear-gradient(135deg,#1565C0,#212121)">PK</div>
+          <div>
+            <strong>Pádraig Kelly</strong>
+            <span>Cover-Up · Upper Arm · Dublin 4</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"Travelled up from Cork specifically to get tattooed by Victor. Worth every mile. The blackwork piece on my ribs is stunning. Proper craftsman, your man."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar" style="background:linear-gradient(135deg,#D32F2F,#4A0E8F)">AH</div>
+          <div>
+            <strong>Aoife Hennessy</strong>
+            <span>Blackwork · Ribcage · Cork</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"Three tattoos done with Victor now — each one better than the last. His attention to detail is mad. The studio is immaculate and the vibe is deadly."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar" style="background:linear-gradient(135deg,#1B5E20,#C5A059)">DC</div>
+          <div>
+            <strong>Declan Connolly</strong>
+            <span>Traditional · Multiple Sessions</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+  <div class="testimonial-nav">
+    <button class="t-prev" id="tPrev">&#8592;</button>
+    <div class="testimonial-dots" id="testimonialDots"></div>
+    <button class="t-next" id="tNext">&#8594;</button>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     BOOKING
+     ═══════════════════════════════════════════════════════════ -->
+<section id="booking">
+  <div class="booking-bg"
+    style="background-image:url('https://images.pexels.com/photos/13304597/pexels-photo-13304597.jpeg?auto=compress&cs=tinysrgb&w=1400')">
+  </div>
+  <div class="booking-overlay"></div>
+  <div class="booking-inner">
+    <div class="booking-info reveal-left">
+      <div class="section-label">Appointments</div>
+      <h2 class="section-title">Book Your<br/><em>Session</em></h2>
+      <div class="divider-rose">
+        <svg viewBox="0 0 220 24" xmlns="http://www.w3.org/2000/svg">
+          <line x1="0" y1="12" x2="88" y2="12" stroke="#C5A059" stroke-width="1"/>
+          <path d="M100 12 C104 5 116 5 120 12 C116 19 104 19 100 12Z" fill="#D32F2F"/>
+          <line x1="132" y1="12" x2="220" y2="12" stroke="#C5A059" stroke-width="1"/>
+        </svg>
+      </div>
+      <p class="booking-desc">Every great tattoo starts with a conversation. Fill in the form and we'll be back to you within 24 hours to discuss your project and check availability.</p>
+
+      <div class="booking-contacts">
+        <a href="https://wa.me/353891234567" class="contact-item">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" width="18" height="18"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z" stroke="#C5A059" stroke-width="1.5"/></svg>
+          </div>
+          <div>
+            <span class="contact-label">WhatsApp / Call</span>
+            <span class="contact-val">+353 89 123 4567</span>
+          </div>
+        </a>
+        <a href="https://instagram.com/victorblesstattooist" class="contact-item">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" width="18" height="18"><rect x="2" y="2" width="20" height="20" rx="5" stroke="#C5A059" stroke-width="1.5"/><circle cx="12" cy="12" r="4" stroke="#C5A059" stroke-width="1.5"/><circle cx="17.5" cy="6.5" r="1" fill="#C5A059"/></svg>
+          </div>
+          <div>
+            <span class="contact-label">Instagram DM</span>
+            <span class="contact-val">@victorblesstattooist</span>
+          </div>
+        </a>
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" width="18" height="18"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z" stroke="#C5A059" stroke-width="1.5"/><circle cx="12" cy="10" r="3" stroke="#C5A059" stroke-width="1.5"/></svg>
+          </div>
+          <div>
+            <span class="contact-label">Location</span>
+            <span class="contact-val">Dublin City Centre, Ireland</span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" width="18" height="18"><circle cx="12" cy="12" r="10" stroke="#C5A059" stroke-width="1.5"/><path d="M12 6v6l4 2" stroke="#C5A059" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <div>
+            <span class="contact-label">Studio Hours</span>
+            <span class="contact-val">Mon–Sat · 10am to 8pm</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="booking-form-wrap reveal-right">
+      <form class="booking-form" id="bookingForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fname">Full Name *</label>
+            <input type="text" id="fname" name="fname" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone / WhatsApp *</label>
+            <input type="tel" id="phone" name="phone" placeholder="+353 ..." required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address *</label>
+          <input type="email" id="email" name="email" placeholder="you@email.com" required />
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="style">Preferred Style</label>
+            <select id="style" name="style">
+              <option value="">Select a style...</option>
+              <option>Old School Traditional</option>
+              <option>Neo-Traditional</option>
+              <option>Blackwork</option>
+              <option>Fine Line</option>
+              <option>Watercolour</option>
+              <option>Cover-Up</option>
+              <option>Not Sure Yet</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="size">Approximate Size</label>
+            <select id="size" name="size">
+              <option value="">Select size...</option>
+              <option>Small (up to 5cm)</option>
+              <option>Medium (5–15cm)</option>
+              <option>Large (15–30cm)</option>
+              <option>Extra Large (30cm+)</option>
+              <option>Sleeve / Full Body</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="placement">Placement on Body</label>
+          <input type="text" id="placement" name="placement" placeholder="e.g. left forearm, ribs, upper back..." />
+        </div>
+        <div class="form-group">
+          <label for="message">Tell Us About Your Idea *</label>
+          <textarea id="message" name="message" rows="4" placeholder="Describe your concept, share any references, tell us the story behind it..." required></textarea>
+        </div>
+        <div class="form-group checkbox-group">
+          <label class="checkbox-label">
+            <input type="checkbox" id="firstTattoo" />
+            <span class="checkbox-custom"></span>
+            This will be my first tattoo
+          </label>
+        </div>
+        <button type="submit" class="btn-primary btn-full" id="submitBtn">
+          <span>Send Enquiry</span>
+          <svg viewBox="0 0 24 24" fill="none" width="18" height="18"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <p class="form-note">We respond within 24 hours. All consultations are free of charge.</p>
+      </form>
+
+      <div class="form-success" id="formSuccess">
+        <div class="success-icon">
+          <svg viewBox="0 0 70 70" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="35" cy="35" r="32" fill="none" stroke="#C5A059" stroke-width="1.5"/>
+            <path d="M20 35 L30 45 L50 25" stroke="#D32F2F" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <h3>Enquiry Sent!</h3>
+        <p>Sound out! We'll be back to you within 24 hours to get the ball rolling on your project.</p>
+        <button class="btn-secondary" onclick="resetForm()">Send Another Enquiry</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══  FOOTER  ═══ -->
+<footer id="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img src="logo.png" alt="Victor Bless" class="footer-logo" />
+      <p class="footer-tagline"><em>Tradition &amp; Art Since 2010</em></p>
+      <p class="footer-location">📍 Dublin City Centre, Ireland</p>
+      <div class="footer-socials">
+        <a href="#" class="social-link" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" width="18" height="18"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+        </a>
+        <a href="#" class="social-link" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24" fill="none" width="18" height="18"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z" stroke="currentColor" stroke-width="1.5"/></svg>
+        </a>
+        <a href="#" class="social-link" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="none" width="18" height="18"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" stroke="currentColor" stroke-width="1.5"/></svg>
+        </a>
+        <a href="#" class="social-link" aria-label="TikTok">
+          <svg viewBox="0 0 24 24" fill="none" width="18" height="18"><path d="M9 12a4 4 0 100 8 4 4 0 000-8zm0 0V4h4a4 4 0 004 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-links">
+      <h4>Navigate</h4>
+      <ul>
+        <li><a href="#about">The Artist</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#styles">Styles</a></li>
+        <li><a href="#process">Our Process</a></li>
+        <li><a href="#booking">Book Now</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-links">
+      <h4>Styles</h4>
+      <ul>
+        <li><a href="#styles">Old School Traditional</a></li>
+        <li><a href="#styles">Neo-Traditional</a></li>
+        <li><a href="#styles">Blackwork</a></li>
+        <li><a href="#styles">Fine Line</a></li>
+        <li><a href="#styles">Cover-Up</a></li>
+        <li><a href="#styles">Watercolour</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-info">
+      <h4>Studio</h4>
+      <p>Dublin City Centre<br/>Ireland</p>
+      <p>Mon–Sat: 10am – 8pm<br/>Sun: Closed</p>
+      <p>+353 89 123 4567</p>
+      <p>@victorblesstattooist</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2024 Victor Bless Tattoo Artist · All rights reserved · Dublin, Ireland</p>
+    <p>Made with passion for the craft</p>
+  </div>
+</footer>
+
+<!-- ═══  TOAST  ═══ -->
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
